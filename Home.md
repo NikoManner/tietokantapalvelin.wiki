@@ -17,7 +17,8 @@ Palvelimen asennus käynnistetään avaamalla Un-used Modules ja valitsemalla si
 
 Tämän jälkeen annetaan pääkäyttötunnukselle postgres salasanaksi esim. Q2werty ja tallennetaan käyttäjätiedot. Ulkopuoliset yhteydet sallitaan Allowed Hosts-painikkeella lisäämällä verkko 192.168.222.0/24 sallittujen koneiden listaan.
 
-image
+![image](https://github.com/user-attachments/assets/8a31cbce-e758-4ab2-a719-5c49b2bee121)
+
 
 Kaikkikäyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin ja salasanat salakirjoitetaan MD5-algoritmilla (Message Digest version 5). Tämä luo rivin host all all 192.168.222.0/24 md5 tiedostoon pg_hba.conf. PostgreSQL v. 15 ei kuitenkaan kuuntele oletuksena muita verkkokortteja kuin 127.0.0.1-korttia. Jos halutaan, että kone kuuntelee kaikkia verkkokortteja lisätään rivi listen_addresses = '*' tiedostoon postgresql.conf. Debian-asennuksessa tiedosto löytyy /etc/postgresql/15/main-hakemistosta.
 
