@@ -54,7 +54,8 @@ Valitsemalla Show all databases-ruudun yhteys näyttää palvelimen kaikki tieto
 Käyttöoikeudet
 Tietokantoihin liittyviä käyttöoikeuksia voidaan määritellä sekä komentopohjaisesti että PG Admin ja DBeaver -sovelluksien graafisista käyttöliittymistä. PostgreSQL:n käyttäjähallinta on erittäin pelkistetty. Käyttäjästä ja käyttäjäryhmästä käytetään termiä rooli (role). Jos roolin avulla voi kirjautua, kyseessä on käyttäjätunnus (user, login). Jos roolilla ei ole kirjautumisominaisuutta se on ryhmä.
 
-image
+![image](https://github.com/user-attachments/assets/14e4c818-b88a-4064-af2d-6d5d5bdd38d8)
+
 
 Kuvan yläosassa olevat oikeudet mahdollistavat pääkäyttöoikeuksien antamisen (Super User). Create Role -oikeuden omaava käyttäjä voi tehdä uusia käyttäjtunnuksia ja ryhmiä. Create Database -oikeuden omaava käyttäjä voi luoda itse omia tietokantoja palvelimelle. Tietokannan luoja on ns. OWNER, jolla on tietokantaan täydet oikeudet. Replication-oikeuden omaava käyttäjä voi tehdä tietokannasta kopioita toiselle tietokantapalvelimelle. Yleensä tämä oikeus antaa myös oikeuden tehdä varmuuskopiointa tietokannasta. Bypass RLS -oikeus mahdollistaa rivikohtaisten (Row Level Security) käyttöoikeusasetusten ohittamisen.
 
