@@ -75,5 +75,6 @@ TRIGGER	Käyttää liipaisimia
 
 Käyttöoikeudet kannattaa ensisijaisesti määritellä käyttäjäryhmille (rooleille, joilla ei ole Can Login -oikeutta) ja liittää sitten yksittäiset käyttäjät näihin ryhmiin. DBeaver ei kuitenkaan tarjoa mahdollisuutta käyttäjien ryhmään lisäämiseen, vaan se on tehtävä PGAdmin-sovelluksessa.
 
-image
+![image](https://github.com/user-attachments/assets/0edac6f5-e8ca-4063-b702-4018f687bcc6)
+
 Jos käyttäjä on jo luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmin-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (properies) hiiren 2-painikkeella.
